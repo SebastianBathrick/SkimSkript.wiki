@@ -1,24 +1,24 @@
 ## What's Done Differently?
 The SkimSkript interpreter utilizes no third-party libraries, so while it possesses the typical lexical analysis, AST parsing, and interpretation that many other tree interpreters have, it also has some quirks that enable its unique syntactic style.
 
-### How Lexical Analysis Works
+### How Lexeme Analysis Works
 A prime example of this occurs during lexical analysis. After scanning the source code and creating lexemes, the lexer's evaluator feeds alphabetic lexemes into a trie structure. If a single alphabetic lexeme is a partial match for a phrase, the next lexeme is analyzed to check if it is part of that phrase as well. If a group of lexemes reaches a trie node containing a token type, those lexemes are grouped as a single token (assuming the following word does not continue a phrase). However, if a partial match does not result in a full match with subsequent lexemes, the system will backtrack, mark the first lexeme as an identifier, and initiate a new trie search with the second lexeme.
 
-> _**First Search (at Trie Root):**_
+1. _**First Search (at Trie Root):**_
 > 
-> "instead" (**Partial Match**) --> "else" (**STOP Invalid Phrase**) --> "if" (**Not Reached**)
+>"instead" (**Partial Match**) --> "else" (**STOP Invalid Phrase**) --> "if" (**Not Reached**)
 > 
-> _**Store First Lexeme:**_
+2. _**Store First Lexeme:**_
 > 
-> "instead" becomes **Token of type Identifier**
+>"instead" becomes **Token of type Identifier**
 > 
-> _**Second Search (at Trie Root):**_
+2. _**Second Search (at Trie Root):**_
+>
+>"else" (**Partial Match**) --> "If" (**Full Match**)
 > 
-> "else" (**Partial Match**) --> "If" (**Full Match**)
+3. _**Store Full Phrase:**_
 > 
-> _**Store Full Phrase:**_
-> 
-> "else" & "if" becomes **Token of type ElseIf**
+>"else" & "if" becomes **Token of type ElseIf**
 
 ## Architecture Overview
 The main components that drive SkimSkript are as follows:
