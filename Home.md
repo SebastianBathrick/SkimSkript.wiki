@@ -1,5 +1,0 @@
-SkimScript is an experimental interpreted language designed to explore various syntactical possibilities. It features flexible, forgiving syntax and enforced typing with runtime coercion, allowing users to write in C-style braces, Python-like keywords, or even natural-language pseudocode. SkimSkript adapts to the programmer — not the other way around.
-
-With support for multiple syntactic styles, programmers can experiment with static types, recursion, and procedural logic without being boxed into rigid syntax rules or overwhelmed by interpreter/compiler errors.
-
-Whether you’re a language designer, a curious programmer, or simply someone who enjoys exploring the boundaries of syntax, this Wiki is intended as both documentation and a sandbox for ideas. Explore the guides, experiment with styles, and see just how far SkimSkript’s flexibility can go.
