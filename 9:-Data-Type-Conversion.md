@@ -10,30 +10,30 @@ Note: Casting will be added in the future.
 	| 3 | int/integer |
 	| 4 | bool/boolean |
 - ### 9.2 ) Data Type Conversion
-		- #### String
-		| Target Type | Conversion Handling |
-		|--------|---------|
-		| float/floating point | Converts float literal to string representation. |
-		| int/integer | Converts int literal to string representation. |
-		| bool | If the string is empty ```false```. If not ```true```. |
-		- #### Floating-Point
-		| Target Type | Conversion Handling |
-		|--------|---------|
-		| string | Parses string to be a float literal. Throws exception if invalid format. |
-		| int/integer | Adds decimal to the end of the number represented by int |
-		| bool | ```false``` if float is exactly ```0.0``` or ```-0.0```. ```true``` otherwise. |
-	- #### Integer
-		| Target Type | Conversion Handling |
-		|--------|---------|
-		| string | Parses string to be a int literal. Throws exception if invalid format. |
-		| float | Truncates digits to the right of the decimal and keeps ones on the left |
-		| bool | ```false``` if int is ```0```. ```true``` otherwise. |
-	- #### Boolean
-		| Target Type | Conversion Handling |
-		|--------|---------|
-		| string | If bool is true ```"true"```. If false ```"false"```. |
-		| float/floating point | If bool is true ```1.0```. If false ```0.0```. |
-		| int/integer | If bool is true ```1```. If false ```0```. |
+	- #### String
+	| Target Type | Conversion Handling |
+	|--------|---------|
+	| float/floating point | Converts float literal to string representation. |
+	| int/integer | Converts int literal to string representation. |
+	| bool | If the string is empty ```false```. If not ```true```. |
+	- #### Floating-Point
+	| Target Type | Conversion Handling |
+	|--------|---------|
+	| string | Parses string to be a float literal. Throws exception if invalid format. |
+	| int/integer | Adds decimal to the end of the number represented by int |
+	| bool | ```false``` if float is exactly ```0.0``` or ```-0.0```. ```true``` otherwise. |
+- #### Integer
+	| Target Type | Conversion Handling |
+	|--------|---------|
+	| string | Parses string to be a int literal. Throws exception if invalid format. |
+	| float | Truncates digits to the right of the decimal and keeps ones on the left |
+	| bool | ```false``` if int is ```0```. ```true``` otherwise. |
+- #### Boolean
+	| Target Type | Conversion Handling |
+	|--------|---------|
+	| string | If bool is true ```"true"```. If false ```"false"```. |
+	| float/floating point | If bool is true ```1.0```. If false ```0.0```. |
+	| int/integer | If bool is true ```1```. If false ```0```. |
 
 
 - ### 9.2 ) Variable Assignment/Initialization Coercion
