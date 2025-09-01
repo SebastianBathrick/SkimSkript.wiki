@@ -4,6 +4,9 @@ This section will go over major parts of each of the main components.
 
 # SkimSkriptCore Class
 ```csharp
+/// <summary> Main class for the SkimSkript source language. </summary> 
+/// <remarks> Handles the complete pipeline: lexical analysis, parsing, and interpretation.
+/// Must be initialized before execution. </remarks>
 public class SkimSkriptCore
 ```
 
@@ -77,7 +80,7 @@ public Y Execute(T componentInput)
 }
 ```
 
-```
+```csharp
 /// <summary>Coordinates lexeme scanning and evaluation to produce tokens.
 /// Populates a <see cref="TokenManagement.TokenContainer"/> using input lines.</summary>
-internal class Lexer : MainComponent<string[], TokenContainer>
+internal class Lexer : MainComponent<string[], TokenContainer>```
