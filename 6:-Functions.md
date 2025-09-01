@@ -1,4 +1,3 @@
-## 6. ) Functions
 SkimSkript offers statically typed support for both user-defined and built-in functions.
 
 - ### 6.1 ) Function Definitions
