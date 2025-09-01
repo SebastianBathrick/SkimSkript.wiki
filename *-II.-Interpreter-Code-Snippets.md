@@ -4,6 +4,10 @@ This section will go over major parts of each of the main components.
 
 # SkimSkriptCore Class
 ```csharp
+public class SkimSkriptCore
+```
+
+```csharp
 /// <summary> Executes the provided source code by tokenizing, parsing, and interpreting it. </summary>
 /// <param name="sourceCode">Array of strings representing the source code to execute. Each string corresponds to a line of code.</param>
 /// <returns>Exit code from the interpreted program execution.</returns>
@@ -72,3 +76,8 @@ public Y Execute(T componentInput)
     return debugReturnData;
 }
 ```
+
+```
+/// <summary>Coordinates lexeme scanning and evaluation to produce tokens.
+/// Populates a <see cref="TokenManagement.TokenContainer"/> using input lines.</summary>
+internal class Lexer : MainComponent<string[], TokenContainer>
