@@ -5,7 +5,7 @@
 	# This is a comment
 	```
 
-## 2. ) Syntax Flexibility	
+## 2. ) Syntax Intricacies
 - ### 2.1 ) Symbols
 	When it comes to non-alphabetic and non-numeric symbols, SkimSkript gives you quite a bit of leeway. You can use any symbol not on this table without interfering with your program.
 
