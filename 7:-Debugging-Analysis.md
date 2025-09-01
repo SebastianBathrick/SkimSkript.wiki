@@ -1,3 +1,4 @@
+- ## 7. ) Debugging/Analysis
 	Currently, debugging and analysis features are in their early stages and are bound to have significant changes
 	- ### 7.1 ) Assertions
 		Assertions can be written simply by using the keyword ```assert``` followed by a conditional expression.
@@ -45,4 +46,5 @@
   		try
   			int myVariable = read("Please enter a whole number:")
   		catch message
-  			print(messa
+  			print(message)
+  		```
