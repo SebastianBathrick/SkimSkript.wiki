@@ -1,5 +1,3 @@
-## 3. ) Data Types
-
 - ### 3.1 ) Integers
 	Whole numbers that truncate (drop/get rid of) digits to the right of the decimal point (without rounding.) The data type can be written as ```int``` or ```integer```. Literals can be purely digits or a negative sign followed by digits. Examples: ```29```, ```5```, and ```-300```.
 
