@@ -21,8 +21,10 @@ A prime example of this occurs during lexical analysis. After scanning the sourc
 >"else" & "if" becomes **Token of type ElseIf**
 
 ## Architecture Overview
-The main components that drive SkimSkript are as follows:
-- Lexer - Encapsulates, abstracts, and performs the lexical analysis previously mentioned to convert source code to tokens for parsing.
-- Parser - Utilizes tokens to build an abstract syntax tree (AST) for interpretation.
-- Interpreter -  Handles the execution of the program recursively traversing the AST to do so. Examples of what this component is responsible for include scope, coercion, and evaluating expressions, among others.
-<img width="1414" height="621" alt="image" src="https://github.com/user-attachments/assets/4336bb45-77ee-4be1-b55c-b5ca9dff65b0" />
+### Lexer
+Encapsulates, abstracts, and performs the lexical analysis previously mentioned to convert source code to tokens for parsing.
+### Parser
+Utilizes tokens to build an abstract syntax tree (AST) for interpretation.
+### Interpreter
+Handles the execution of the program recursively traversing the AST to do so. Examples of what this component is responsible for include scope, coercion, and evaluating expressions, among others.
+<img width="1520" height="637" alt="InterpreterDesign (6)" src="https://github.com/user-attachments/assets/fa7b5a69-53de-417a-8867-2a8c6d82acc1" />
