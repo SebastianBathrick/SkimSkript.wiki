@@ -296,15 +296,15 @@ SkimSkript offers statically typed support for both user-defined and built-in fu
 	A host of built-in (not user-defined) functions.
 
 	Note: Built-in function identifiers ARE case-sensitive (soon to be changed.)
-	- ### print
+	- #### print
 		Outputs string arguments to the terminal (each argument prints to its own line)
 		- Parameters: 0 or more string arguments
 		- Returns: void
-	- ### read
+	- #### read
 		Accepts keyboard input from the terminal, and optionally displays a prompt.
 		- Parameters: 0 or 1 string argument to display as a prompt
 		- Returns: string
-       	- ### clear
+       	- #### clear
 		Clears all lines from the terminal.
 		- Parameters: 0
 		- Returns: void
