@@ -1,4 +1,3 @@
-## 5. ) Control Structures
 - ### 5.1 ) Conditional Statements
 	- #### If Statements 
 		If statements work virtually the same as any other language, but you have the option to use the ```then``` keyword.
