@@ -10,7 +10,7 @@ Note: Casting will be added in the future.
 	| 3 | int/integer |
 	| 4 | bool/boolean |
 - ### 9.2 ) Data Type Conversion
-	- #### String
+    - #### String
 	| Target Type | Conversion Handling |
 	|--------|---------|
 	| float/floating point | Converts float literal to string representation. |
@@ -22,13 +22,13 @@ Note: Casting will be added in the future.
 	| string | Parses string to be a float literal. Throws exception if invalid format. |
 	| int/integer | Adds decimal to the end of the number represented by int |
 	| bool | ```false``` if float is exactly ```0.0``` or ```-0.0```. ```true``` otherwise. |
-- #### Integer
+    - #### Integer
 	| Target Type | Conversion Handling |
 	|--------|---------|
 	| string | Parses string to be a int literal. Throws exception if invalid format. |
 	| float | Truncates digits to the right of the decimal and keeps ones on the left |
 	| bool | ```false``` if int is ```0```. ```true``` otherwise. |
-- #### Boolean
+    - #### Boolean
 	| Target Type | Conversion Handling |
 	|--------|---------|
 	| string | If bool is true ```"true"```. If false ```"false"```. |
