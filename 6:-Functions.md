@@ -1,7 +1,7 @@
 SkimSkript offers statically typed support for both user-defined and built-in functions.
 
-- ### 6.1 ) Function Definitions & Bodies
-	- #### Brief
+- ## 6.1 ) Function Definitions & Bodies
+	- ### Brief
 		A brief function definition begins with the keyword ```def```, followed by an optional ``` data type```, a case-sensitive ```identifier```, parentheses ```()``` (even if empty), and a ```block```.
 	
 		```python
@@ -16,7 +16,7 @@ SkimSkript offers statically typed support for both user-defined and built-in fu
 		def bool BoolFunction() { return true }
 		```
 
-	- #### Verbose
+	- ### Verbose
 		A verbose function definition starts with the keywords ```define function``` followed by an optional data-type, ```identifier```, parenthesis ```()``` (even if empty), and a block. 
 		
 		```javascript
@@ -30,7 +30,7 @@ SkimSkript offers statically typed support for both user-defined and built-in fu
 		
 		define boolean function BoolFunction() { give back true }
 		```
-	 - #### Mix
+	 - ### Mix
 		And of course, you can combine the syntaxes.
 
 		```python
@@ -42,7 +42,7 @@ SkimSkript offers statically typed support for both user-defined and built-in fu
 		
 		def floating point function GetFloatValue() { give back 30.0 }
 		```
-  	- #### Implicit Blocks
+  	- ### Implicit Blocks
   		Functions containing only one statement in their body do not require curly braces.
 		```python
 		def Greet(string name)
@@ -51,8 +51,8 @@ SkimSkript offers statically typed support for both user-defined and built-in fu
   		def int Sum(int left, int right) return left + right
   		```
 
-- ### 6.2 ) Return Statements
-	- #### Void Functions
+- ## 6.2 ) Return Statements
+	- ### Void Functions
 		A function can exit at any point in its body using a return statement — either the keyword ```return``` or the phrase ```give back```. For void functions (functions that don't return a value), return statements are optional but can still be used for clarity or early exits.
 
 		```python
@@ -82,7 +82,7 @@ SkimSkript offers statically typed support for both user-defined and built-in fu
 		}
 		```
 
-	- #### Value-Returning Function
+	- ### Value-Returning Function
 		If a function is defined to return a value, it must use return or give back followed by an ```expression``` before exiting. That expression must match the declared return type or be coercible to it at runtime. If it doesn't, the interpreter will raise an error.
 
 		```python
@@ -113,10 +113,10 @@ SkimSkript offers statically typed support for both user-defined and built-in fu
 		}
 		```
 
-- ### 6.3 ) Function Reference+Value Parameters
+- ## 6.3 ) Function Reference+Value Parameters
 	Functions accept both statically typed pass-by-value and pass-by-reference parameters.
 
-	- #### Pass-by-Value Parameters
+	- ### Pass-by-Value Parameters
 		Parameter declarations appear inside the parentheses to the left of the identifier. A ```data type``` followed by an ```identifier``` denotes a pass-by-value parameter. To declare multiple parameters, repeat this pattern to the right of the first.
 
 		```python
@@ -128,7 +128,7 @@ SkimSkript offers statically typed support for both user-defined and built-in fu
 			return left + right
 		}
 		```
-	- #### Pass-by-Reference Parameters
+	- ### Pass-by-Reference Parameters
 		Pass-by-reference parameters follow the same rules as pass-by-value, with one key difference: pass-by-reference declarations require the use of ```ref``` or ```reference to``` before the data type.
 
 		```python
@@ -142,10 +142,10 @@ SkimSkript offers statically typed support for both user-defined and built-in fu
 			float2 = float2 + 1
 		}
 		```
-- ### 6.4 ) Function Calls
+- ## 6.4 ) Function Calls
 	To call a function, use its identifier followed by opening and closing parentheses. If it has parameters, list the expressions or identifiers you'd like to send as arguments inside the parentheses. If a parameter is passed by reference, the argument forwarded **must be an identifier** and must be labeled using ```ref``` or ```reference to```.
 
-	- #### Brief
+	- ### Brief
 		```csharp
 		PrintString("This is a string argument!")
 		
@@ -156,7 +156,7 @@ SkimSkript offers statically typed support for both user-defined and built-in fu
 		
 		IncrementInts(ref myInt1 ref myInt2)
 		```	
-	 - #### Verbose
+	 - ### Verbose
  		 Optionally, when calling a function outside an expression, you can use ```run``` before the identifier. Inside an expression, you optionally use ```value from```.
     
 		```csharp
