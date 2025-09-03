@@ -1,6 +1,6 @@
 This section will go over major parts of each of the main components. 
 
-#### THIS DOES NOT INCLUDE ALL CODE AND XML DOCS. THE REST CAN BE FOUND IN THE REPO MAIN BRANCH
+**THIS INCLUDES SPECIFIC CODE AND XML DOCS. THE REST CAN BE FOUND IN THE REPO MAIN BRANCH**
 
 # SkimSkriptCore Class
 ```csharp
