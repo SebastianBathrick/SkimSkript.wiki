@@ -1,6 +1,6 @@
 SkimSkript offers statically typed support for both user-defined and built-in functions.
 
-- ### 6.1 ) Function Definitions
+- ### 6.1 ) Function Definitions & Bodies
 	- #### Brief
 		A brief function definition begins with the keyword ```def```, followed by an optional ``` data type```, a case-sensitive ```identifier```, parentheses ```()``` (even if empty), and a ```block```.
 	
