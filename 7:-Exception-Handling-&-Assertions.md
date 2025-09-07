@@ -47,3 +47,5 @@ Implicit blocks also work with try catch statements (i.e. no curly braces are ne
   	catch message
   		print(message)
 ```
+7.3 ) Common Exceptions
+When 
