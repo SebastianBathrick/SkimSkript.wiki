@@ -26,7 +26,7 @@ Processes Lexemes to generate and cache Tokens in a [TokenContainer](https://git
 <br>
 
 # [Parser Class](https://github.com/SebastianBathrick/SkimSkript/blob/main/MainComponents/Parser.cs)
-Utilizes tokens to build an abstract syntax tree (AST) composed of [Nodes](https://github.com/SebastianBathrick/SkimSkript/tree/main) for interpretation. 
+Utilizes tokens to build an abstract syntax tree (AST) composed of [Nodes](https://github.com/SebastianBathrick/SkimSkript/blob/main/Nodes/Node.cs) for interpretation. 
 
 ## Major Node Classes
 ### [_ExpressionNode_](https://github.com/SebastianBathrick/SkimSkript/blob/main/Nodes/ExpressionNodes/ExpressionNode.cs)
