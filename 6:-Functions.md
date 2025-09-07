@@ -7,13 +7,13 @@ A brief function definition begins with the keyword ```def```, followed by an op
 ```python
 def NoReturnTypeFunction() { }
 
-def int IntFunction() { return 1 }
+def int IntFunction() return 1 
 
-def float FloatFunction() { return 1.0 }
+def float FloatFunction() return 1.0
 
-def string StringFunction() { return "Hello" }
+def string StringFunction() return "Hello"
 
-def bool BoolFunction() { return true }
+def bool BoolFunction() return true
 ```
 
 ### Verbose
