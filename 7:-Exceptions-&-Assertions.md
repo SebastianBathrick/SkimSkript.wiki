@@ -28,7 +28,7 @@ Note: As of writing, user-defined exceptions have not been implemented, but are 
 	}
 ```
 
-## Getting Exception Messages
+## Accessing Exception Messages
 Optionally, by writing an identifier directly after the ```catch``` keyword you can access the exception message using the identifier (it's treated as a variable).
 ```python
 	try
@@ -67,7 +67,7 @@ Line 004 | int = 1
 ## Coercion Error
 Coercion errors occur when the interpreter attempts to implicitly convert a value from its original type to a target type without the value being properly formatted and/or compatible. Coercion occurs at runtime when evaluating an expression; therefore, these errors can occur after the program has already started to execute code. 
 
-To avoid unexpected behavior caused by unknown or unreliable values, it's highly recommended to make use of [try-catch statements](). A good example of using try-catch statements to handle unknown values defensively is showcased in [7.2 Try-Catch Statements]() in the first example.
+To avoid unexpected behavior caused by unknown or unreliable values, it's highly recommended to make use of [try-catch statements](https://github.com/SebastianBathrick/SkimSkript/wiki/7:-Exceptions-&-Assertions#72--try-catch-statements). A good example of using try-catch statements to handle unknown values defensively is showcased in [7.2 Try-Catch Statements](https://github.com/SebastianBathrick/SkimSkript/wiki/7:-Exceptions-&-Assertions#72--try-catch-statements) in the first example.
 
 ### Example
 This error is especially prevalent when coercing strings to other types. This code shows a mistake that results in a coercion error.'
