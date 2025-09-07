@@ -7,7 +7,7 @@ Base class for all primary components that perform the main functionality of the
 # [Lexer Class](https://github.com/SebastianBathrick/SkimSkript/blob/main/MainComponents/Lexer.cs)
 Encapsulates, abstracts, and performs the lexical analysis to convert source code to [Tokens](https://github.com/SebastianBathrick/SkimSkript/blob/main/Tokens/Token.cs) and cache them in a [TokenContainer](https://github.com/SebastianBathrick/SkimSkript/blob/main/Tokens/TokenContainer.cs) that will be sent to parsing.
 
-#### The majority of lexical analysis is accomplished by two helper classes:
+## Helper Classes
 
 ### [_Scanner_](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/LexicalAnalysis/Scanner.cs)
 Processes input lines to generate [Lexemes](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/LexicalAnalysis/Lexeme.cs) for use in the evaluator. It identifies [LexemeTypes](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/LexicalAnalysis/ScannerEnums.cs) (e.g., numeric, textual, operators) using character analysis and caches them in a [LexemeContainer](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/LexicalAnalysis/LexemeContainer.cs) object to be output. 
@@ -19,7 +19,7 @@ Processes Lexemes to generate and cache Tokens in a [TokenContainer](https://git
 # [Parser Class](https://github.com/SebastianBathrick/SkimSkript/blob/main/MainComponents/Parser.cs)
 Utilizes tokens to build an abstract syntax tree (AST) composed of [Nodes](https://github.com/SebastianBathrick/SkimSkript/tree/main) for interpretation. 
 
-#### Some major [Node](https://github.com/SebastianBathrick/SkimSkript/tree/main) types include:
+## Major Node Classes
 ### [_ExpressionNode_](https://github.com/SebastianBathrick/SkimSkript/blob/main/Nodes/ExpressionNodes/ExpressionNode.cs)
 Represents an expression with an operator, a left operand, and right operand used to model operations.
 
@@ -38,13 +38,13 @@ Abstract class representing a node containing data associated with a subroutine.
 # [Interpreter Class](https://github.com/SebastianBathrick/SkimSkript/blob/main/MainComponents/Interpreter.cs)
 Handles the execution of the program by recursively traversing the AST and utilizing its data.
 
-#### This class is composed of the following helper classes:
+## Helper Classes
 ### [_OperationInterpreter_](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/Interpretation/OperationInterpreter.cs)
 Provides methods for performing mathematical and comparison operations on nodes.
 ### [_ScopeManager_](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/Interpretation/ScopeManager.cs)
 Module that changes scope and retrieves in-scope values/references based on associated identifiers at runtime. 
 ### [_CoercionInterpreter_](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/Interpretation/CoercionInterpreter.cs)
 Provides methods for coercing nodes to different types and performing logical operations. 
-## MainComponent Pipeline Diagram
+# MainComponent Pipeline Diagram
 The following is a diagram of the general architecture of the entire program. 
 <img width="1520" height="380" alt="InterpreterDesign (6)" src="https://github.com/user-attachments/assets/fa7b5a69-53de-417a-8867-2a8c6d82acc1" />
