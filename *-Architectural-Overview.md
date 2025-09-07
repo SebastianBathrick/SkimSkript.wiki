@@ -30,7 +30,7 @@ Utilizes tokens to build an abstract syntax tree (AST) composed of [Nodes](https
 
 ## Major Node Classes
 ### [_ExpressionNode_](https://github.com/SebastianBathrick/SkimSkript/blob/main/Nodes/ExpressionNodes/ExpressionNode.cs)
-Represents an expression with an operator, a left operand, and right operand used to model operations.
+Abstract generic class represents an expression with an operator, a left operand, and right operand used to model operations.
 
 ### [_StatementNode_](https://github.com/SebastianBathrick/SkimSkript/blob/main/Nodes/StatementNodes/StatementNode.cs)
 Abstract class that is meant to be the parent of all nodes that represent statements supported by the source language.
