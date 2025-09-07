@@ -47,7 +47,15 @@ Utilizes tokens to build an abstract syntax tree (AST) composed of [Nodes](https
     Abstract class representing a node containing data associated with a subroutine. That data includes the subroutine's [IdentifierNode](https://github.com/SebastianBathrick/SkimSkript/blob/main/Nodes/IdentifierNode.cs), parameters it accepts, a return type, and whether or not it's variadic.
 
 ## [Interpreter](https://github.com/SebastianBathrick/SkimSkript/blob/main/MainComponents/Interpreter.cs)
-Handles the execution of the program by recursively traversing the AST and utilizing its data. Examples of what this component is responsible for include scope, coercion, and evaluating expressions, among others.
+Handles the execution of the program by recursively traversing the AST and utilizing its data.
+
+#### This class is composed of the following helper classes:
+- ### [_OperationInterpreter_](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/Interpretation/OperationInterpreter.cs)
+    Provides methods for performing mathematical and comparison operations on nodes.
+- ### [_ScopeManager_](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/Interpretation/ScopeManager.cs)
+    Module that changes scope and retrieves in-scope values/references based on associated identifiers runtime. 
+- ### [_CoercionInterpreter_](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/Interpretation/CoercionInterpreter.cs)
+    Provides methods for coercing nodes to different types and performing logical operations. 
 ## MainComponent Pipeline Diagram
 The following is a diagram of the general architecture of the entire program. 
 <img width="1520" height="380" alt="InterpreterDesign (6)" src="https://github.com/user-attachments/assets/fa7b5a69-53de-417a-8867-2a8c6d82acc1" />
