@@ -1,8 +1,8 @@
 # [SkimSkriptCore Class](https://github.com/SebastianBathrick/SkimSkript/blob/main/SkimSkriptCore.cs)
-Instantiates, caches, and exchanges data between the Lexer, Parser, and Interpreter to form a MainComponent pipeline. In essence, it's the middleman for each step from source code to execution.
+Instantiates, caches, and exchanges data for the Lexer, Parser, and Interpreter to form a MainComponent pipeline. In essence, it's the middleman for each step from source code to execution.
 
 # [MainComponent](https://github.com/SebastianBathrick/SkimSkript/blob/main/MainComponents/MainComponent.cs)
-Base class for all primary components that perform the main functionality of the SkimSkript interpreter (Lexer, Parser, and Interpreter). This class features debugging functionality to help with development and debugging. This class also supports displaying optional execution times, object input, and object output in the form of console logs.
+Base class for all primary components that perform the main functionality of the SkimSkript interpreter (Lexer, Parser, and Interpreter). This class features debugging functionality to help with development and debugging. Optionally, execution times, component input, and component output can be displayed in verbose console logs.
 
 # [Lexer Class](https://github.com/SebastianBathrick/SkimSkript/blob/main/MainComponents/Lexer.cs)
 Encapsulates, abstracts, and performs the lexical analysis to convert source code to [Tokens](https://github.com/SebastianBathrick/SkimSkript/blob/main/Tokens/Token.cs) and cache them in a [TokenContainer](https://github.com/SebastianBathrick/SkimSkript/blob/main/Tokens/TokenContainer.cs) that will be sent to parsing.
