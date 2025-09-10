@@ -1,9 +1,9 @@
-## What is SkimSkript?
+# What is SkimSkript?
 SkimSkript is an experimental interpreted language meant to explore different syntactical possibilities. It features flexible, forgiving syntax and enforced typing with runtime coercion, allowing users to write in C-style braces, Python-like keywords, or even natural-language pseudocode. SkimSkript adapts to the programmer — not the other way around.
 
 With support for multiple syntactic styles, programmers can experiment with reference parameters, recursion, and procedural logic without being boxed into rigid syntax rules or overwhelmed by compiler errors.
 
-### Programmer Freedom
+## Programmer Freedom
 #### Would you like to stick to something more reminiscent of the <u>***C family of languages***</u>? You can!
 ```csharp
 int Factorial(int number)
@@ -36,28 +36,25 @@ of f(n-1).
 ```
 
 ```python
-
-let int i = 10
 declare bool isRunning as true
 
 while isRunning
 	try {
-		int selectedNum = read("Please enter a whole number")
+		int selectedNum = read("Please enter a whole number:")
 		int resultNum = Fibonacci(selectedNum)
 
+		# Print the result.
 		print("Fibonacci number for " + selectedNum + " is " + resultNum)
 
-		Set isRunning to the value of EnterNewNumber()
+		# Ask the user if they want to enter a new number.
+		set isRunning to the value of EnterNewNumber()
 	}
 	raise print("Invalid input. please try again.") 
 
-int function Fibonacci(int number):
-	# Optional keywords like "then" + verbose operators
-	If number is at most 1 then return number.
-    # Optional phrases like "the value of" (multi-word tokens)
-	Otherwise, return the value of Fibonacci(number-1) plus Fibonacci(number-2).
+Define int function Fibonacci(int number):
+	If number is at most 1 then return number. Otherwise, return the value of 
+	Fibonacci(number-1) plus Fibonacci(number-2).
 
 def boolean function EnterNewNumber()
-	read("Would you like to enter a new number? (y/n)") is 'y'
-
+	give back read("Would you like to enter a new number? (y/n):") is "y"
 ```
