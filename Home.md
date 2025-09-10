@@ -37,36 +37,26 @@ of f(n-1).
 
 ```python
 
-# Multiple ways to declare variables "let", "declare-as", & more
 let int i = 10
 declare bool isRunning as true
 
-# Blocks with braces & single line blocks without braces
 while isRunning
 	try {
-		# Runtime coercion like a string to an integer
 		int selectedNum = read("Please enter a whole number")
-
-		# Recursive function calls
 		int resultNum = Fibonacci(selectedNum)
 
-		# String concatenation
 		print("Fibonacci number for " + selectedNum + " is " + resultNum)
 
-		#  Alt assignment syntax (currently all statements have alternate syntax)
 		Set isRunning to the value of EnterNewNumber()
 	}
-	# Flexible spacing & line breaks
 	raise print("Invalid input. please try again.") 
 
-# Optional & alternate keywords w/ indifference to casing
 Define int function Fibonacci(int number):
 	# Optional keywords like "then" + verbose operators
 	If number is at most 1 then return number.
     # Optional phrases like "the value of" (multi-word tokens)
 	Otherwise, return the value of Fibonacci(number-1) plus Fibonacci(number-2).
 
-# Single statement functions (no braces)
 Define boolean function EnterNewNumber()
 	read("Would you like to enter a new number? (y/n)") is 'y'
 
