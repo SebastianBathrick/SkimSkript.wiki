@@ -51,13 +51,13 @@ while isRunning
 	}
 	raise print("Invalid input. please try again.") 
 
-Define int function Fibonacci(int number):
+int function Fibonacci(int number):
 	# Optional keywords like "then" + verbose operators
 	If number is at most 1 then return number.
     # Optional phrases like "the value of" (multi-word tokens)
 	Otherwise, return the value of Fibonacci(number-1) plus Fibonacci(number-2).
 
-Define boolean function EnterNewNumber()
+def boolean function EnterNewNumber()
 	read("Would you like to enter a new number? (y/n)") is 'y'
 
 ```
