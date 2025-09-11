@@ -15,6 +15,6 @@ A prime example of unique interpreter design occurs during lexical analysis. Aft
     "else" & "if" becomes **Token of type ElseIf**
 
 ***
-[Find more technical information about the interpreter here](https://github.com/SebastianBathrick/SkimSkript/wiki/*-How-the-Interpreter-Works)
+[Find more technical information about the interpreter here](https://github.com/SebastianBathrick/SkimSkript/wiki/*-Architectural-Overview)
 
 ## MORE EXAMPLES AND EXPLANATIONS COMING SOON...
