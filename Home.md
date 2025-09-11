@@ -1,5 +1,5 @@
 # What is SkimSkript?
-SkimSkript is an experimental interpreted language meant to explore different syntactical possibilities. It features flexible, forgiving syntax and enforced typing with runtime coercion, allowing users to write in C-style braces, Python-like keywords, or even natural-language pseudocode. SkimSkript adapts to the programmer — not the other way around.
+SkimSkript is an experimental interpreted language meant to explore different syntactical possibilities. It features flexible, forgiving syntax and enforced typing with runtime coercion, allowing users to write in C-style braces, Python-like keywords, or even code that is reminiscent of written English. SkimSkript adapts to the programmer — not the other way around.
 
 With support for multiple syntactic styles, programmers can experiment with reference parameters, recursion, and procedural logic without being boxed into rigid syntax rules or overwhelmed by compiler errors.
 
@@ -35,6 +35,7 @@ If n is 0 or n is 1 then return 1. Otherwise, return n multiplied by the value
 of f(n-1).
 ```
 
+#### And even better, you can <u>***mix & match syntax***</u> to <u>***tailor your own style***</u>, making your <u>***code truly your own***</u>:
 ```python
 declare bool isRunning as true
 
