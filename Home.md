@@ -1,9 +1,11 @@
-# What is SkimSkript?
+# SkimSkript Programming Language Interpreter
+
+## What is SkimSkript?
 SkimSkript is an experimental interpreted language meant to explore different syntactical possibilities. It features flexible, forgiving syntax and enforced typing with runtime coercion, allowing users to write in C-style braces, Python-like keywords, or even code that is reminiscent of written English. <u>***SkimSkript adapts to the programmer — not the other way around.***</u>
 
 With support for multiple syntactic styles, programmers can experiment with reference parameters, recursion, and procedural logic without being boxed into rigid syntax rules or overwhelmed by interpreter/compiler errors.
 
-## Programmer Freedom
+### Programmer Freedom
 #### Would you like to stick to something more reminiscent of the <u>***C family of languages***</u>? You can!
 ```csharp
 int Factorial(int number)
