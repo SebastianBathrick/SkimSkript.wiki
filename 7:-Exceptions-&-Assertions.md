@@ -1,10 +1,10 @@
 # 7.1 ) Assertions
-Assertions can be written simply by using the keyword ```assert``` followed by a conditional expression.
+Assertions can be written simply by using the keyword ```assert` followed by a conditional expression.
 ```python
 # Evaluates to true, and control will continue
 assert 3 + 5 == 8
 	
-# Evaluates to false, and control will stop and the terminal will display an error
+# Evaluates to false, and control will stop, and the terminal will display an error
 assert 3 + 5 == 7 
 ```
 # 7.2 ) Try-Catch Statements
@@ -41,7 +41,7 @@ Optionally, by writing an identifier directly after the ```catch``` keyword, you
 		print(message)
 	}
 ```
-Implicit blocks also work with try catch statements (i.e. no curly braces are needed for single statement blocks)
+Implicit blocks also work with try catch statements (i.e., no curly braces are needed for single statement blocks)
 ```
   	try
   		int myVariable = read("Please enter a whole number:")
@@ -85,7 +85,7 @@ Note that in the expression to initialize ```myNumber```, a decimal string liter
 
 #### Error Terminal Output
 ```
-[Error]: "1..2" string cannot be converted to floating-point
+[Error]: "1..2" string cannot be converted to a floating-point
 Line 005| float myFloat = leadingDigits + "." + trailingDigits
 ```
 
