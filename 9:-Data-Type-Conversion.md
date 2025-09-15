@@ -1,4 +1,4 @@
-SkimSkript includes runtime coercion with quirks to work with its statically-typed features.
+SkimSkript includes runtime coercion with quirks to work with its statically-typed features. Note that there are limits to the flexibility of conversion due to static types and the lack of conversion definitions between some datatypes, which can lead to coercion/conversion exceptions if rules are violated. [You can read more about coercion/conversion exceptions here](https://github.com/SebastianBathrick/SkimSkript/wiki/7:-Exceptions-&-Assertions#coercion-error)
 
 Note: Casting will be added in the future.
 - ### 9.1 ) Expression Coercion
