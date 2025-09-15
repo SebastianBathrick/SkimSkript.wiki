@@ -68,7 +68,7 @@ def ModifyGlobalVar()
 ```
  
 #### Local Scope
-Variables declared in a function body are only accessible within that body or nested bodies. The same logic applies to function bodies, and similarly, parameters are only accessible within that function's body, but are declared in the function definition.
+Variables declared in a function body are only accessible within that body. Similarly, parameters are only accessible within that function's body, but are declared in the function definition.
 
 ```python
 # Parameter "rightOperand" can only be used inside the block below
@@ -86,7 +86,7 @@ def AddFiveAndPrint(int rightOperand)
 		print("x" + sum)
 }
 
-# Neither the parameter or variable above can be used here
+# Neither the parameter nor the variable above can be used here
 AddFiveAndPrint(20)
 ```
 
