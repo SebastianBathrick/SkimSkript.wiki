@@ -1,6 +1,6 @@
 - ### 5.1 ) Conditional Statements
 	- #### If Statements 
-		If statements work virtually the same as any other language, but you have the option to use the ```then``` keyword.
+		If statements work virtually the same as any other language, but you have the option to use the ```then``` keyword after the statement's expression.
 		
 		```csharp
 		if myCondition is true then
@@ -50,7 +50,7 @@
 		```
  
  - ### 5.2 ) Loops
-	While loops provide three different syntactic options to choose from before your loop condition. ```while```, ```repeat while```, and ```repeat code while```.
+	While loops provide three different syntactic options to choose from before the loop condition. ```while```, ```repeat while```, and ```repeat code while```.
 
 	```python
 	int iterator1 = 0
@@ -79,10 +79,10 @@
 	```
  
 - ### 5.3 ) Control Structure Blocks
-	Control structures have two separate "types" or "styles" of blocks you can choose depending on your preference.
+	Control structures offer two separate block types, allowing you to choose the one that best suits your preference.
 
 	- #### Explicit Blocks
-		You can define an explicit block by an opening and closing curly brace (i.e., ```{``` and ```}```.) Explicit blocks can contain one or more statements. However, a block must be explicit if it includes more than one statement (as mentioned in the implicit blocks section).
+		You can define an explicit block using an opening and closing curly brace (i.e., ```{``` and ```}```). Explicit blocks can contain one or more statements.
 
 		```python
 		bool isRunning = true
@@ -100,8 +100,8 @@
 			}
 		}
 		```
-	- #### Implicit Blocks
-		If not defined by opening and closing curly braces, then the interpreter will treat an expected block as implicit. Unlike explicit blocks, only singular statements are allowed by the interpreter in implicit blocks.
+	- #### Single Statement Blocks
+		If there is no opening curly brace, then the interpreter will treat the block as a "single statement block". Single statement blocks require no curly braces, but can only contain a one statement that directly trails the control structure's condition (or the optional ```then``` keyword).
 
 		```python
 		bool isRunning = true
