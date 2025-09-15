@@ -1,5 +1,5 @@
 ## 1. ) Comments
- - To comment, use the pound sign (i.e., ```#```) at the end of any required code (or lack thereof) followed by your comment:
+ - To comment, use the pound sign (i.e., ```#```) on a blank line or trailing code followed by your comment:
 
 	```python
 	# This is a comment
@@ -16,11 +16,11 @@
 	| ^^  | "|
 	
 - ### 2.2 ) Float Period/Decimal Rules
-	**Periods can affect your program if not used correctly.** Periods/decimals are used in floating-point numbers, but in most other cases are ignored. 
-	- Single float --> ```1.0``` --> Expected Syntax
-	- Single float --> ```1.0...``` --> Extra periods are ignored
-	- Single integer --> ```.1``` --> Floats start with digits
-	- Two integers --> ```1..0``` --> Second periods are interpreted as trailing an int
+	**Periods can break your program if not used correctly.** Periods/decimals are used in floating-point numbers, but in most other cases are ignored. 
+	- Single float --> ```1.0``` --> Expected Syntax for a float literal.
+	- Single float --> ```1.0...``` --> Extra periods are ignored at the end of a float literal.
+	- Single integer --> ```.1``` --> Floats must start with digits before the decimal or else they'll be treated as an integer (subject to change).
+	- Two integers --> ```1..0``` --> If more than one decimal is present between two digits, then it will be interpreted as two separate integers.
 
 - ### 2.3 ) Whitespace and Lines
 	As long as there is at least a single space between alphabetic and numeric lexemes, the interpreter ignores any other whitespace and/or break lines:
@@ -33,10 +33,10 @@
 
 - ### 2.4 ) Keywords/Phrases
     - #### Important Definitions
-        Lone Keywords - Reserved tokens consisting of a single lexeme/word.
-        Phrases - Reserved tokens composed of two or more lexemes/words.
+        Lone Keywords - Reserved tokens consisting of a single alphabetic lexeme/word.
+        Phrases - Reserved tokens composed of two or more alphabetic lexemes/words.
     - #### Implications of Phrases
-        "Why do I need to know the difference between a lone keyword and a phrase?" you may ask—the answer you might find handy. Words/lexemes that don't match a lone keyword, but are a part of a phrase, can actually be valid identifiers and are not reserved. For example, let's say you create a variable called "greater" and initialize it to 2. Then you declare another variable and initialize it to 1, naming it "less". While "greater than" and "less than" are both phrases, "greater" and "less" themselves do not make up the entirety of either of those phrases and are not lone keywords. As a result, both "greater" and "less" are valid identifiers.
+        "Why do I need to know the difference between a lone keyword and a phrase?" you may ask—the answer you might find handy. Alphabetic words/lexemes that don't match a lone keyword, but are a part of a phrase, can actually be valid identifiers and are not reserved. For example, let's say you create a variable called "greater" and initialize it to 2. Then you declare another variable named "less" and initialize it to 1. While "greater than" and "less than" are both phrases, "greater" and "less" themselves are only single words within phrases and are not lone keywords. As a result, both "greater" and "less" are valid identifiers.
 
 
 	#### Reserved Keywords
