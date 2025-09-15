@@ -1,8 +1,6 @@
-SkimSkript offers statically typed support for both user-defined and built-in functions.
-
 ## 6.1 ) Function Definitions & Bodies
 ### Brief
-A brief function definition begins with the keyword ```def```, followed by an optional ``` data type```, a case-sensitive ```identifier```, parentheses ```()``` (even if empty), and a ```block```.
+A brief function definition begins with the keyword ```def```, followed by a ```data type```, a case-sensitive ```identifier```, parentheses ```()```, and a ```block```.
 
 ```python
 def NoReturnTypeFunction() { }
@@ -17,7 +15,7 @@ def bool BoolFunction() return true
 ```
 
 ### Verbose
-A verbose function definition starts with the keywords ```define function``` followed by an optional data-type, ```identifier```, parenthesis ```()``` (even if empty), and a block. 
+A verbose function definition starts with the keywords ```define function``` followed by a data-type, ```identifier```, parentheses ```()``` (even if empty), and a ```block```. 
 
 ```javascript
 define function NoReturnTypeFunction()
@@ -42,8 +40,8 @@ define bool IsThisAFunction() { return true }
 
 def floating point function GetFloatValue() { give back 30.0 }
 ```
-### Implicit Blocks
-Functions containing only one statement in their body do not require curly braces.
+### Single Statement Blocks
+Functions containing only one statement in their body **do not require curly braces**.
 ```python
 def Greet(string name)
 print("Hello " + name)
@@ -53,7 +51,7 @@ def int Sum(int left, int right) return left + right
 
 ## 6.2 ) Return Statements
 ### Void Functions
-A function can exit at any point in its body using a return statement — either the keyword ```return``` or the phrase ```give back```. For void functions (functions that don't return a value), return statements are optional but can still be used for clarity or early exits.
+A function can exit at any point in its body using a return statement, which can be either the keyword ```return``` or the phrase ``` give back```. For void functions (functions that don't return a value), return statements are optional but can still be used for clarity or early exits.
 
 ```python
 def ExitEarly()
@@ -71,7 +69,7 @@ def ExitInNestedBlock()
     {
         print("I'm going to return from inside a control structure!")
 
-        # Even inside a nested block a return statement will exit
+        # Even inside a nested block, a return statement will exit
         # the function entirely when executed
         return
     }
@@ -83,7 +81,7 @@ def ExitInNestedBlock()
 ```
 
 ### Value-Returning Function
-If a function is defined to return a value, it must use return or give back followed by an ```expression``` before exiting. That expression must match the declared return type or be coercible to it at runtime. If it doesn't, the interpreter will raise an error.
+If a function is defined to return a value, it must use return or give back followed by an ```expression``` before exiting. That expression must match the declared return type or be coercible to that type at runtime.
 
 ```python
 def int ReturnOnePlusOne()
@@ -96,7 +94,7 @@ def float ReturnMyVariable()
 {
     float myVar = 32.0
 
-    # Returns value of variable which is the float 32.0
+    # Returns the value of the variable, which is the float 32.0
     return myVar
 }
 
@@ -117,7 +115,7 @@ def int FailToReturnValue()
 Functions accept both statically typed pass-by-value and pass-by-reference parameters.
 
 ### Pass-by-Value Parameters
-Parameter declarations appear inside the parentheses to the left of the identifier. A ```data type``` followed by an ```identifier``` denotes a pass-by-value parameter. To declare multiple parameters, repeat this pattern to the right of the first.
+Parameters are defined inside the function definition's parentheses. A ```data type``` followed by an ```identifier``` denotes a pass-by-value parameter. To declare multiple parameters, repeat this pattern, trailing the first parameter.
 
 ```python
 def PrintString(int stringParameter)
@@ -143,7 +141,7 @@ float2 = float2 + 1
 ```
 
 ## 6.4 ) Function Calls
-To call a function, use its identifier followed by opening and closing parentheses. If it has parameters, list the expressions or identifiers you'd like to send as arguments inside the parentheses. If a parameter is passed by reference, the argument forwarded **must be an identifier** and must be labeled using ```ref``` or ```reference to```.
+To call a function, use its identifier followed by ```opening and closing parentheses```. If the function has parameters, list the ```expressions``` or ```identifiers``` you'd like to send as arguments inside the parentheses. If a parameter is passed by reference, the argument forwarded **must be an identifier** and must be labeled using ```ref``` or ```reference to```.
 
 ### Brief
 ```csharp
@@ -170,7 +168,7 @@ int myInt2 = 2
 ## 6.5 ) Built-In Functions
 The language provides several built-in functions (distinct from user-defined functions).
 
-Note: Built-in function identifiers are case-sensitive (soon to be changed).
+Note: Built-in function identifiers are case-sensitive (subject to change).
 
 ### print
 Prints string arguments to the terminal's standard output. Arguments are separated by spaces and followed by a newline. A call without arguments prints just a newline.
