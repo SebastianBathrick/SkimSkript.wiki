@@ -2,7 +2,7 @@ SkimSkript includes runtime coercion with quirks to work with its statically-typ
 
 Note: Casting will be added in the future.
 - ### 9.1 ) Expression Coercion
-	Coercion can happen within an expression with factors of different types.
+	Coercion occurs in an expression that contains factors of different types.
 	| Precedence | Data Type |
 	|--------|---------|
 	| 1 | string |
@@ -19,13 +19,13 @@ Note: Casting will be added in the future.
 	- #### Floating-Point
 	| Target Type | Conversion Handling |
 	|--------|---------|
-	| string | Parses string to be a float literal. Throws exception if invalid format. |
+	| string | Parses string to be a float literal. Throws an exception if the format is invalid. |
 	| int/integer | Adds decimal to the end of the number represented by int |
 	| bool | ```false``` if float is exactly ```0.0``` or ```-0.0```. ```true``` otherwise. |
     - #### Integer
 	| Target Type | Conversion Handling |
 	|--------|---------|
-	| string | Parses string to be a int literal. Throws exception if invalid format. |
+	| string | Parses string to be an int literal. Throws an exception if the format is invalid. |
 	| float | Truncates digits to the right of the decimal and keeps ones on the left |
 	| bool | ```false``` if int is ```0```. ```true``` otherwise. |
     - #### Boolean
@@ -37,12 +37,12 @@ Note: Casting will be added in the future.
 
 
 - ### 9.2 ) Variable Assignment/Initialization Coercion
-	When assigning an expression to a variable the expression will be coerced to match the variable's declared data type.
+	When assigning an expression to a variable, the expression will be coerced to match the variable's declared data type.
 	```python
-	# The string literal here will be casted to an integer 1
+	# The string literal here will be cast to an integer 1
 	int myInteger = "1"
 
-	# Here the 3.14 will have the digits after the decimal truncated
+	# Here, 3.14 will have the digits after the decimal truncated
 	myInteger = 3.14
 
 	# Output: 3
