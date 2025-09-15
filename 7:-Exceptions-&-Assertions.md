@@ -1,4 +1,3 @@
-Currently, debugging and analysis features are in their early stages and are bound to undergo significant changes
 # 7.1 ) Assertions
 Assertions can be written simply by using the keyword ```assert``` followed by a conditional expression.
 ```python
@@ -9,7 +8,7 @@ assert 3 + 5 == 8
 assert 3 + 5 == 7 
 ```
 # 7.2 ) Try-Catch Statements
-Try-catch statements start with a ```try``` and a block where the expected code runs. ```catch``` follows with its block afterwards. 
+Try-catch statements start with a ```try``` and a block containing the statements that might throw exception(s). ```catch``` follows that block with its own block afterwards. 
 
 Note: As of writing, user-defined exceptions have not been implemented, but are coming soon.
 ```python
@@ -29,7 +28,7 @@ Note: As of writing, user-defined exceptions have not been implemented, but are 
 ```
 
 ## Accessing Exception Messages
-Optionally, by writing an identifier directly after the ```catch``` keyword you can access the exception message using the identifier (it's treated as a variable).
+Optionally, by writing an identifier directly after the ```catch``` keyword, you can access the exception message using that identifier (it's treated as a variable).
 ```python
 	try
 	{
@@ -38,7 +37,7 @@ Optionally, by writing an identifier directly after the ```catch``` keyword you 
 	}
 	catch message
 	{
-  		# Will print "'hello' string cannot be converted to integer"
+  		# Will print "'hello' string cannot be converted to an integer"
 		print(message)
 	}
 ```
@@ -51,10 +50,10 @@ Implicit blocks also work with try catch statements (i.e. no curly braces are ne
 ```
 # 7.3 ) Common Exceptions
 ## Syntax Error
-As the SkimSkript interpreter parses each token, it does so for the most part sequentially, with the occasional small look-ahead. As this process takes place, tokens are expected in a particular order and need to match specific patterns. However, if any token violates these rules, it will result in an error being output to the terminal, and the SkimSkript source code will not be able to execute. This error will show the line & column in which the violation occurred,  the token type expected based on previous tokens up to that point, and what it received instead.
+As the SkimSkript interpreter parses each token, it does so, for the most part, sequentially, with the occasional look-ahead. As this process takes place, tokens are expected in a particular order and need to match specific patterns. However, if any token violates these rules, it will result in an error being output to the terminal, and the SkimSkript source code will not be able to execute. This error will show the line & column in which the violation occurred,  the token type expected, and what it received instead.
 
 ### Example
-For example, if a programmer intended to write this integer variable declaration ```int myNum = 1```, but forgot the identifier, and instead wrote ```int = 1```, they could receive an error that looks like what's below.
+For example, if a programmer intended to write this integer variable declaration ```int myNum = 1```, but forgot the identifier, and instead wrote ```int = 1```, they will receive an error that looks like what's below.
 #### Error Terminal Output
 ```
 [Error]: [L4:C5] Expected identifier but got assignment operator.
@@ -82,7 +81,7 @@ string trailing = ".2"
 float myNumber = leadingDigits + "." + trailing
 ```
 
-**Note** that in the expression to initialize ```myNumber```, a decimal string literal ```"."``` is included to separate the two variables in the concatenated string. The problem is that the ```trailing``` string variable is already initialized to have a decimal as its first character. So the result of this concatenation will be a string containing ```"1..2"```. This string value cannot be coerced and parsed into a float, and as a result, a coercion error will occur during runtime on the final line. The error would be similar the one below.
+Note that in the expression to initialize ```myNumber```, a decimal string literal ```"."``` is included to separate the two variables in the concatenated string. The problem is that the ```trailing``` string variable already contains a decimal character. So the result of this concatenation will be a string containing ```"1..2"```. This string value cannot be coerced and parsed into a float, and as a result, a coercion error will occur during runtime on the final line. The error would be similar to the one below.
 
 #### Error Terminal Output
 ```
