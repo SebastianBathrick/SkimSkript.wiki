@@ -6,7 +6,7 @@ SkimSkript is an experimental interpreted language meant to explore different sy
 With support for multiple syntactic styles, programmers can experiment with reference parameters, recursion, and procedural logic without being boxed into rigid syntax rules or overwhelmed by interpreter/compiler errors.
 
 ### Programmer Freedom
-#### Would you like to stick to something more reminiscent of the <u>***C family of languages***</u>? You can!
+***Would you like to stick to something more reminiscent of the <u>***C family of languages***</u>? You can!***
 ```csharp
 int Factorial(int number)
 {
@@ -21,7 +21,7 @@ int Factorial(int number)
 }
 ```
 
-#### Maybe you want to mix in a little <u>***Pythonic***</u> syntax:
+***Maybe you want to mix in a little <u>***Pythonic***</u> syntax:***
 ```python
 def int factorial(int number):
 	if number == 0 or number == 1:
@@ -30,14 +30,14 @@ def int factorial(int number):
 		return number * factorial(number - 1)
 ```
 
-#### You may want something more <u>***verbose***</u>, like something similar to a <u>***proof***</u>, or closer to <u>***written English***</u>. In that case, SkimSkript has got you covered:   
+***You may want something more <u>***verbose***</u>, like something similar to a <u>***proof***</u>, or closer to <u>***written English***</u>. In that case, SkimSkript has got you covered:***   
 ```
 Define integer function f(Integer 'n') :
 If n is 0 or n is 1 then return 1. Otherwise, return n multiplied by the value 
 of f(n-1).
 ```
 
-#### And even better, you can <u>***mix & match syntax***</u> to <u>***tailor your own style***</u>, making your <u>***code truly your own***</u>:
+***And even better, you can <u>***mix & match syntax***</u> to <u>***tailor your own style***</u>, making your <u>***code truly your own***</u>:***
 ```python
 declare bool isRunningUser as true
 
