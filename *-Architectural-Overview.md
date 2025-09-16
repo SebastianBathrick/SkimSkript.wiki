@@ -19,7 +19,7 @@ Performs lexical analysis to convert source code to [Tokens](https://github.com/
 Processes input lines to generate [Lexemes](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/LexicalAnalysis/Lexeme.cs) for use in the evaluator. It identifies [LexemeTypes](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/LexicalAnalysis/ScannerEnums.cs) (e.g., numeric, textual, operators) using character analysis and caches them in a [LexemeContainer](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/LexicalAnalysis/LexemeContainer.cs) object for output. 
 
 ### [_Evaluator_](https://github.com/SebastianBathrick/SkimSkript/blob/main/Helpers/LexicalAnalysis/Evaluator.cs)
-Processes Lexemes to generate and cache Tokens in a [TokenContainer](https://github.com/SebastianBathrick/SkimSkript/blob/main/Tokens/TokenContainer.cs) for output. It contains special functionality to handle keywords, alternative keywords, and phrases.
+Processes Lexemes to generate and cache Tokens in a [TokenContainer](https://github.com/SebastianBathrick/SkimSkript/blob/main/Tokens/TokenContainer.cs) for output. It contains special functionality to handle keywords, alternative keywords, and [phrases](https://github.com/SebastianBathrick/SkimSkript/wiki/1%E2%80%902:-Comments-&-Syntax-Intricacies#24--keywordsphrases).
 
 > [Click here to read about the difference between keywords and phrases.](https://github.com/SebastianBathrick/SkimSkript/wiki/1%E2%80%902:-Comments-&-Syntax-Intricacies#24--keywordsphrases)<br><br>
 > [Click here to read more about lexeme evaluation.](https://github.com/SebastianBathrick/SkimSkript/wiki/*-Unique-Interpreter-Design#alphabetic-lexeme-evaluation).
