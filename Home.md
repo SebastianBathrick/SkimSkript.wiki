@@ -1,4 +1,4 @@
-# SkimSkript Wiki Home
+# SkimSkript Wiki
 **<u>Warning:</u> This Wiki is still a work in progress. Some details might be missing or outdated and will be changed/added in future updates.**
 ## What is SkimSkript?
 SkimSkript is an experimental interpreted language meant to explore different syntactical possibilities. It features flexible and forgiving syntax, allowing users to write in C-style braces, Python-like keywords, or even code that is reminiscent of written English.
