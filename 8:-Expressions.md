@@ -29,4 +29,4 @@
 	| <= | is at most, less than or equal |
 	| \|\| | or |
 	| && | and |
-	| ^^ | or just |
+	| ^^ | or just ("xor" will be added) |
