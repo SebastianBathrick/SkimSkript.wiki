@@ -67,7 +67,7 @@ def ModifyGlobalVar()
 }
 ```
  
-#### Local Scope
+#### Function Scope
 Variables declared in a function body are only accessible within that body. Similarly, parameters are only accessible within that function's body, but are declared in the function definition.
 
 ```python
