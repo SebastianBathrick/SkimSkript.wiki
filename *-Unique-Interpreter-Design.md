@@ -141,4 +141,5 @@ private TokenType EvaluateAlphabetic()
 ***
 [Find more technical information about the interpreter here](https://github.com/SebastianBathrick/SkimSkript/wiki/*-Architectural-Overview)
 
-## MORE EXAMPLES AND EXPLANATIONS COMING SOON...
+> [!NOTE]  
+> More information will be added to this section soon...
