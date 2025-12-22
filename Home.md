@@ -108,7 +108,7 @@ dotnet build
 	C:\Users\Sebastian\Desktop\SkimSkript\Programs\HelloWorld.sk
 	```
  
- 6. Demo code to experiment with can be found in **(PARENT DIRECTORY)\SkimSkript\\Programs\\[FromWiki.sk](https://github.com/SebastianBathrick/SkimSkript/blob/main/Programs/FromWiki.sk)**. Explanations of each demo can be found in this Wiki.
+ 6. Demo code to experiment with can be found in **(PARENT DIRECTORY)\SkimSkript\\Programs\\[FromWiki.sk](https://github.com/SebastianBathrick/SkimSkript/blob/main/Programs/FromWiki.sk)**. Explanations for each demo can be found in this Wiki.
 
  7. For extra information about flags and execution settings, use the ```--help``` flag as an argument.
 
