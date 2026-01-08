@@ -131,6 +131,6 @@ Handles the execution of the program by recursively traversing the AST and utili
 
 ## Pipeline Architecture Diagram
 The following is a diagram of the general architecture of the entire program. 
-<img alt="InterpreterDesign" src="PipelineArchitectureDiagram.svg" />
+<img alt="InterpreterDesign" src="https://github.com/SebastianBathrick/SkimSkript/blob/main/PipelineArchitectureDiagram.svg" />
 
 #### [**You can read more about the interpreter's architecture here.**](https://github.com/SebastianBathrick/SkimSkript/wiki/*-Architectural-Overview)
