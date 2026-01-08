@@ -3,6 +3,8 @@ SkimSkript is an experimental interpreted language meant to explore different sy
 
 SkimSkript's interpreter is entirely written from scratch without the assistance of any third-party libraries or tools, allowing for fine-tuned and unique features not found in other interpreters. With support for multiple syntactic styles, programmers can experiment with procedural logic, static typing, coercion, and more without being boxed into rigid syntax rules or overwhelmed by interpreter/compiler errors.
 
+#### **[Click here to read the Wiki to see in-depth details.](https://github.com/SebastianBathrick/SkimSkript/wiki)**
+
 # Flexible Syntax
 SkimSkript supports syntax similar to C-family languages:
 ```csharp
@@ -78,8 +80,8 @@ def boolean function EnterNewNumber()
 ### Requirements
 - **.NET 8.0 SDK**
 - **Git**
-- * **No external dependencies**
-```bash
+- **No external dependencies**
+```powershell
 git clone https://github.com/SebastianBathrick/SkimSkript.git
 cd SkimSkript
 dotnet restore
@@ -97,18 +99,17 @@ dotnet build
 3. Copy the ```HelloWorld.sk filepath```.
 
 4. Using the terminal, navigate to the SkimSkript project folder & type:
-	```bash
-	dontnet run <.SK FILEPATH>
+	```powershell
+	dotnet run <.SK FILEPATH>
 	```
  
 5. Then the program will execute, and upon successful execution, the terminal will look something like this:
-	```
-	C:\Users\Sebastian\Desktop\SkimSkript> dotnet run 
+	```powershell
+	PS C:\Users\Sebastian\Tutorial\SkimSkript> dotnet run -- ..\HelloWorld.sk
 	Hello World
-	C:\Users\Sebastian\Desktop\SkimSkript\Programs\HelloWorld.sk
 	```
  
- 6. Demo code to experiment with can be found in **(PARENT DIRECTORY)\SkimSkript\\Programs\\[FromWiki.sk](https://github.com/SebastianBathrick/SkimSkript/blob/main/Programs/FromWiki.sk)**. Explanations for each demo can be found in this Wiki.
+ 6. Demo code to experiment with can be found in **(PARENT DIRECTORY)\SkimSkript\\Programs\\[FromWiki.sk](https://github.com/SebastianBathrick/SkimSkript/blob/main/Programs/FromWiki.sk)**. The demo code is from examples directly from the wiki, so info about the code & syntax is on the [Wiki](https://github.com/SebastianBathrick/SkimSkript/wiki).
 
  7. For extra information about flags and execution settings, use the ```--help``` flag as an argument.
 
@@ -128,8 +129,8 @@ Utilizes tokens to build an abstract syntax tree (AST) composed of [Nodes](https
 ### [Interpreter Class](https://github.com/SebastianBathrick/SkimSkript/blob/main/MainComponents/Interpreter.cs)
 Handles the execution of the program by recursively traversing the AST and utilizing its data.
 
-## MainComponent Pipeline Diagram
+## Pipeline Architecture Diagram
 The following is a diagram of the general architecture of the entire program. 
-<img width="1520" height="380" alt="InterpreterDesign (6)" src="https://github.com/user-attachments/assets/fa7b5a69-53de-417a-8867-2a8c6d82acc1" />
+<img alt="InterpreterDesign" src="PipelineArchitectureDiagram.svg" />
 
 #### [**You can read more about the interpreter's architecture here.**](https://github.com/SebastianBathrick/SkimSkript/wiki/*-Architectural-Overview)
