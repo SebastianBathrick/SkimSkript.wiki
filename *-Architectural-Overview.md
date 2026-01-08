@@ -63,6 +63,6 @@ Provides methods for coercing nodes to different types and performing logical op
 ***
 <br>
 
-# MainComponent Pipeline Diagram
+# Pipeline Architecture Diagram
 The following is a diagram of the general architecture of the entire program. 
-<img width="1520" height="380" alt="InterpreterDesign (6)" src="https://github.com/user-attachments/assets/fa7b5a69-53de-417a-8867-2a8c6d82acc1" />
+<img alt="Pipeline Architecture Diagram SVG" src="https://github.com/SebastianBathrick/SkimSkript/blob/main/PipelineArchitectureDiagram.svg" />
